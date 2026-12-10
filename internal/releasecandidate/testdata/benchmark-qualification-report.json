@@ -13,11 +13,11 @@
     "files": [
       {
         "name": "other-models-catalog.yaml",
-        "sha256": "1c9a8737f6502765c6ee1bd23b9d422237a62cd3e95e11b4de10bda4773945ff"
+        "sha256": "e2672d3b75fb9d17613b6c247d6c461bf83212c4efef9b284f37a8dda9a8d1bc"
       },
       {
         "name": "validated-models-catalog.yaml",
-        "sha256": "a75ed2be4316bbb138e3edc34b0fd623a41d961549cee4495065859c0d637e59"
+        "sha256": "77ad4258b43555cd9780fb25b4ed0ec8a7a63773238d1add4a009ce732f08927"
       }
     ]
   },
