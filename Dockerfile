@@ -37,7 +37,7 @@ RUN sh scripts/check-runtime-catalogs.sh && serving-runtime-catalog --check && \
 # Only immutable revisions are accepted. No benchmark data or pre-staged
 # build/release-candidate directory is needed in the local build context.
 ARG BENCHMARK_DATA_REPOSITORY=https://github.com/red-hat-data-services/models-perf-benchmark-data.git
-ARG BENCHMARK_REVISION=13dba9787ab6de028cfed5d9cbfb3fd40c0624ce
+ARG BENCHMARK_REVISION=5982e7949bec697cbd34afa1866290512aa338b8
 ARG CATALOG_DATA_REPOSITORY=https://github.com/red-hat-data-services/ai-hub-catalog.git
 ARG CATALOG_REVISION=
 ARG VALIDATE_RELEASE
