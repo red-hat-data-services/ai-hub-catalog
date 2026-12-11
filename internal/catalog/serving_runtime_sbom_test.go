@@ -384,9 +384,9 @@ func TestDownloadAttestationsUsesPrivateAuthConfig(t *testing.T) {
 	}
 	cosign := `#!/bin/sh
 test "$1 $2" = 'download attestation' || exit 1
-test -f "$DOCKER_CONFIG/config.json" || exit 2
-test "$(stat -c %a "$DOCKER_CONFIG")" = 700 || exit 3
-test "$(stat -c %a "$DOCKER_CONFIG/config.json")" = 600 || exit 4
+test "$(find "$DOCKER_CONFIG" -prune -type d -perm 0700 -print)" = "$DOCKER_CONFIG" || exit 3
+config="$DOCKER_CONFIG/config.json"
+test "$(find "$config" -prune -type f -perm 0600 -print)" = "$config" || exit 4
 printf '%s' "$DOCKER_CONFIG"
 `
 	if err := os.WriteFile(filepath.Join(dir, "cosign"), []byte(cosign), 0755); err != nil {
